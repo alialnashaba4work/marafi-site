@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>إدارة مرافئ</title>
-<meta name="description" content="إدارة مرافئ: مشاريع مركز مرافئ للتدريب والتطوير وعروضها التفاعلية في مكان واحد.">
+<meta name="description" content="إدارة مرافئ: أماكن الدورات وملفات الإدارة لمركز مرافئ للتدريب والتطوير في مكان واحد.">
 <meta property="og:title" content="إدارة مرافئ">
-<meta property="og:description" content="مشاريع مركز مرافئ للتدريب والتطوير وعروضها التفاعلية.">
+<meta property="og:description" content="أماكن الدورات وملفات الإدارة لمركز مرافئ للتدريب والتطوير.">
 <meta property="og:image" content="assets/covers/midad.jpg">
 <link rel="icon" href="assets/marafi-blue-mark.svg">
 <link rel="preload" href="assets/fonts/greta/greta-arabic-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -29,18 +29,18 @@ header{position:relative;overflow:hidden}
 header::after{content:"";position:absolute;inset-inline-end:-120px;bottom:-220px;width:520px;height:520px;border-radius:50%;box-shadow:0 0 0 60px #ffffff10,0 0 0 120px #ffffff0a,0 0 0 180px #ffffff07;pointer-events:none}
 header .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding-block:56px 64px}
 header img{height:150px;width:auto}
-.go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#fff;color:var(--blue);text-decoration:none;font-weight:700;font-size:18px;min-height:54px;padding:0 26px;border-radius:14px;box-shadow:0 6px 20px #0E2A4730}
-.go:hover{background:var(--sand);color:#0E2A47}
-.go svg{width:20px;height:20px}
-.section{font-size:20px;margin:40px 0 4px}
 h1{font-size:clamp(34px,5vw,50px);line-height:1.08;margin:0 0 10px;font-weight:700}
 header p{margin:0;font-size:18px;max-width:56ch;opacity:.92}
-.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding-block:26px 8px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.filters button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--sand);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:24px;padding-block:18px 56px}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.jump a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:14px;background:#fff;color:var(--blue);text-decoration:none;font-weight:700;font-size:17px;box-shadow:0 6px 20px #0E2A4730}
+.jump a:hover{background:var(--sand);color:#0E2A47}
+.jump b{font-weight:500;font-size:14px;background:var(--chip);color:var(--blue);border-radius:999px;padding:0 9px;line-height:24px}
+section{padding-block:44px 8px;scroll-margin-top:12px}
+.shead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-bottom:2px solid var(--line);padding-bottom:12px}
+.shead h2{font-size:30px}
+.shead p{margin:0;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:24px;padding-block:24px}
 .grid.one{grid-template-columns:minmax(0,1fr)}
 article{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .one article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
@@ -59,9 +59,8 @@ li{background:var(--chip);border-radius:8px;padding:3px 10px;font-size:14px;font
 .open:hover{filter:brightness(1.1)}
 .links{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}.links .open{margin-top:0}
 .open.alt{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
-.go2{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb0}.go2:hover{background:#ffffff1c;color:#fff}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.cta .go{margin-top:0}
 .empty{padding:40px 0;color:var(--soft)}
+main{padding-bottom:40px}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}header img{height:90px;order:-1}.one article{grid-template-columns:minmax(0,1fr)}.one .cover{min-height:0;aspect-ratio:16/9}}
@@ -72,43 +71,36 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 <header><div class="wrap">
  <div>
   <h1>إدارة مرافئ</h1>
-  <p>مشاريع مركز مرافئ للتدريب والتطوير في مكان واحد، مع عرض تفاعلي لكل مشروع.</p>
-  <div class="cta"><a class="go" href="midad/index.html">الذهاب إلى ستوديو المداد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a><a class="go go2" href="midad/3d/index.html">طريقة العرض 2</a></div>
+  <p>كل ما تحتاجه إدارة مركز مرافئ للتدريب والتطوير في مكان واحد.</p>
+  <nav class="jump" id="jump" aria-label="الأقسام"></nav>
  </div>
  <img src="assets/marafi-white-full.svg" alt="مرافئ">
 </div></header>
 <main class="wrap">
- <h2 class="section">المشاريع</h2>
- <div class="filters" id="filters"></div>
- <div class="grid" id="grid"><p class="empty">جارٍ تحميل المشاريع…</p></div>
+ <div id="sections"><p class="empty">جارٍ التحميل…</p></div>
 </main>
 <footer><div class="wrap"><span>مركز مرافئ للتدريب والتطوير</span><span id="updated"></span></div></footer>
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const $=id=>document.getElementById(id);
-let all=[],cat='الكل';
+const arrow='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>';
 function card(p){
- return '<article><a class="cover" href="'+esc(p.link)+'" tabindex="-1" aria-hidden="true"><img loading="lazy" src="'+esc(p.cover)+'" alt=""></a>'+
- '<div class="body"><div class="meta"><span class="status">'+esc(p.status)+'</span><span>'+esc(p.place)+'</span><span>'+esc(p.category)+'</span></div>'+
- '<h2>'+esc(p.name)+'</h2><p>'+esc(p.summary)+'</p>'+
- '<ul>'+(p.facts||[]).map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>'+
- '<div class="links">'+(p.views||[{label:'افتح العرض',link:p.link}]).map((v,i)=>'<a class="open'+(i?' alt':'')+'" href="'+esc(v.link)+'">'+esc(v.label)+'</a>').join('')+'</div></div></article>'
+ const links=p.links||[],first=links[0]?.href;
+ return '<article>'+(p.cover?'<a class="cover" href="'+esc(first||'#')+'" tabindex="-1" aria-hidden="true"><img loading="lazy" src="'+esc(p.cover)+'" alt=""></a>':'')+
+ '<div class="body"><div class="meta">'+(p.tag?'<span class="status">'+esc(p.tag)+'</span>':'')+(p.meta||[]).map(m=>'<span>'+esc(m)+'</span>').join('')+'</div>'+
+ '<h2>'+esc(p.name)+'</h2>'+(p.summary?'<p>'+esc(p.summary)+'</p>':'')+
+ (p.facts?.length?'<ul>'+p.facts.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>':'')+
+ '<div class="links">'+links.map((v,i)=>'<a class="open'+(i?' alt':'')+'" href="'+esc(v.href)+'"'+(v.download?' download':'')+'>'+esc(v.label)+'</a>').join('')+'</div></div></article>'
 }
-function render(){
- const list=all.filter(p=>(cat==='الكل'||p.category===cat));
- $('grid').className='grid'+(list.length===1?' one':'');
- $('grid').innerHTML=list.length?list.map(card).join(''):'<p class="empty">لا توجد مشاريع مطابقة.</p>';
-}
-fetch('projects.json').then(r=>r.json()).then(data=>{
- all=data;
- const cats=['الكل',...new Set(data.map(p=>p.category))];
- $('filters').innerHTML=cats.length>2?cats.map(c=>'<button type="button" aria-pressed="'+(c===cat)+'">'+esc(c)+'</button>').join(''):'';
- $('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;[...$('filters').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
- const last=data.map(p=>p.updated).filter(Boolean).sort().pop();
- if(last)$('updated').textContent='آخر تحديث: '+last;
- render();
-}).catch(()=>{$('grid').innerHTML='<p class="empty">تعذّر تحميل قائمة المشاريع.</p>'});
+fetch('site.json').then(r=>r.json()).then(site=>{
+ const secs=site.sections||[];
+ $('jump').innerHTML=secs.map(x=>'<a href="#'+esc(x.id)+'">'+esc(x.title)+' <b>'+x.items.length+'</b>'+arrow+'</a>').join('');
+ $('sections').innerHTML=secs.map(x=>'<section id="'+esc(x.id)+'" aria-labelledby="h-'+esc(x.id)+'"><div class="shead"><h2 id="h-'+esc(x.id)+'">'+esc(x.title)+'</h2>'+(x.intro?'<p>'+esc(x.intro)+'</p>':'')+'</div>'+
+  '<div class="grid'+(x.items.length===1?' one':'')+'">'+(x.items.length?x.items.map(card).join(''):'<p class="empty">لا يوجد محتوى بعد.</p>')+'</div></section>').join('');
+ if(site.updated)$('updated').textContent='آخر تحديث: '+site.updated;
+ if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}).catch(()=>{$('sections').innerHTML='<p class="empty">تعذّر تحميل المحتوى.</p>'});
 }
 </script>
 </body>
