@@ -55,3 +55,6 @@ dialog::backdrop{background:#08192e8a;backdrop-filter:blur(4px)}
 #shot bdi{font-family:Plex,Arial,sans-serif;font-weight:700;margin-inline-start:2px}
 @media(max-width:410px){#shot{padding-inline:9px;font-size:.84rem;gap:5px}.actions{gap:2px}.identity h1{font-size:1.12rem}}
 @media(max-width:342px){#shot i{display:none}}
+
+#home{display:flex;align-items:center;gap:9px;height:42px;padding-inline:12px;border-radius:10px;font-weight:600;color:#45596e;text-decoration:none}#home:hover{background:var(--hover);color:var(--accent)}#home svg{width:20px;height:20px}
+@media(max-width:730px){#home span{display:none}#home{padding:8px;height:37px}}
