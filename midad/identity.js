@@ -2,17 +2,17 @@ export async function image(src){
  const el=new Image();el.src=src;await el.decode();return el;
 }
 const blue='#1C75BC',ink='#0E2A47',mist='#E8F1FA',sand='#E3C58F',white='#FBFCFE';
-let logo={},font='Greta';
+let logo={},font='Greta Arabic';
 export async function prepare(){
  const keys=['blue-mark','white-mark','blue-full','white-full'];
- await Promise.all([...keys.map(async k=>{logo[k]=await image('assets/marafi-'+k+'.svg')}),...['700 80px Greta','500 42px Greta','400 35px Greta','600 48px Plex','700 80px Plex'].map(pk=>document.fonts.load(pk,'أهلًا وسهلًا بكم'))])
+ await Promise.all([...keys.map(async k=>{logo[k]=await image('assets/marafi-'+k+'.svg')}),...['700 80px "Greta Arabic"','500 42px "Greta Arabic"','400 35px "Greta Arabic"','300 35px "Greta Arabic"'].map(pk=>document.fonts.load(pk,'أهلًا وسهلًا بكم'))])
 }
 function surface(w,h,bg){
  const c=document.createElement('canvas');c.width=w;c.height=h;
  const p=c.getContext('2d',{alpha:false,willReadFrequently:true});p.fillStyle=bg;p.fillRect(0,0,w,h);
  p.direction='rtl';p.textBaseline='middle';p.textAlign='center';p.imageSmoothingQuality='high';
  p.label=(s,x,y,size,color,weight=700,align='center',width=w*.94)=>{
-  p.fillStyle=color;p.font=weight+' '+size+'px '+font+',Plex,sans-serif';p.textAlign=align;p.fillText(s,x,y,width)
+  p.fillStyle=color;p.font=weight+' '+size+'px "'+font+'",sans-serif';p.textAlign=align;p.fillText(s,x,y,width)
  };
  p.logo=(img,x,y,mw,mh)=>{
    let sc=Math.min(mw/img.naturalWidth,mh/img.naturalHeight),iw=img.naturalWidth*sc,ih=img.naturalHeight*sc;
@@ -44,7 +44,7 @@ export function artwork(brand,img,slide){
  const user=brand&&img,m=brand&&!img;
  const {main,dark}=user?palette(img):{main:m?blue:'#34455a',dark:false};
  const textCol=m?ink:'#1c2a3a',detail=m?sand:'#c2cbd8';
- font=m?'Greta':'Plex';
+ font='Greta Arabic';
  function badge(p,x,y,w,h,neg=false,full=false){
   if(!brand)return;
   if(m){p.logo(logo[(neg?'white':'blue')+(full?'-full':'-mark')],x,y,w,h);return}

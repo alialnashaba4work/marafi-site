@@ -3,26 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مشاريع مرافئ</title>
-<meta name="description" content="معرض مشاريع مركز مرافئ للتدريب والتطوير: جولات تفاعلية وعروض لكل مشروع في مكان واحد.">
-<meta property="og:title" content="مشاريع مرافئ">
-<meta property="og:description" content="معرض مشاريع مركز مرافئ للتدريب والتطوير.">
+<title>إدارة مرافئ</title>
+<meta name="description" content="إدارة مرافئ: مشاريع مركز مرافئ للتدريب والتطوير وعروضها التفاعلية في مكان واحد.">
+<meta property="og:title" content="إدارة مرافئ">
+<meta property="og:description" content="مشاريع مركز مرافئ للتدريب والتطوير وعروضها التفاعلية.">
 <meta property="og:image" content="assets/covers/midad.jpg">
 <link rel="icon" href="assets/marafi-blue-mark.svg">
-<link rel="preload" href="assets/fonts/greta-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/greta/greta-arabic-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Greta;src:url(assets/fonts/greta-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:Greta;src:url(assets/fonts/greta-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Plex;src:url(assets/fonts/arabic-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Plex;src:url(assets/fonts/arabic-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Plex;src:url(assets/fonts/arabic-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Plex;src:url(assets/fonts/arabic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Greta Arabic";src:url(assets/fonts/greta/greta-arabic-light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Greta Arabic";src:url(assets/fonts/greta/greta-arabic-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Greta Arabic";src:url(assets/fonts/greta/greta-arabic-medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Greta Arabic";src:url(assets/fonts/greta/greta-arabic-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Greta Arabic";src:url(assets/fonts/greta/greta-arabic-bold-italic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}
 :root{color-scheme:light dark;
  --blue:#1C75BC;--sand:#E3C58F;
  --bg:light-dark(#ffffff,#0b1a2c);--ink:light-dark(#0E2A47,#eaf1f8);--soft:light-dark(#4a5f75,#a9bccf);
  --card:light-dark(#ffffff,#10243a);--line:light-dark(#dbe5ef,#22384f);--chip:light-dark(#E8F1FA,#173049)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Plex,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Greta Arabic",sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 header{background:var(--blue);color:#fff}
@@ -30,7 +29,6 @@ header{position:relative;overflow:hidden}
 header::after{content:"";position:absolute;inset-inline-end:-120px;bottom:-220px;width:520px;height:520px;border-radius:50%;box-shadow:0 0 0 60px #ffffff10,0 0 0 120px #ffffff0a,0 0 0 180px #ffffff07;pointer-events:none}
 header .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding-block:56px 64px}
 header img{height:150px;width:auto}
-h1,h2{font-family:Greta,Plex,system-ui,sans-serif}
 .go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#fff;color:var(--blue);text-decoration:none;font-weight:700;font-size:18px;min-height:54px;padding:0 26px;border-radius:14px;box-shadow:0 6px 20px #0E2A4730}
 .go:hover{background:var(--sand);color:#0E2A47}
 .go svg{width:20px;height:20px}
@@ -59,6 +57,10 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 li{background:var(--chip);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:500}
 .open{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;min-height:46px;padding:0 22px;border-radius:12px}
 .open:hover{filter:brightness(1.1)}
+.links{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}.links .open{margin-top:0}
+.open.alt{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.go2{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb0}.go2:hover{background:#ffffff1c;color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.cta .go{margin-top:0}
 .empty{padding:40px 0;color:var(--soft)}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -69,9 +71,9 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 <body>
 <header><div class="wrap">
  <div>
-  <h1>مشاريع مرافئ</h1>
+  <h1>إدارة مرافئ</h1>
   <p>مشاريع مركز مرافئ للتدريب والتطوير في مكان واحد، مع عرض تفاعلي لكل مشروع.</p>
-  <a class="go" href="midad/index.html">الذهاب إلى ستوديو المداد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+  <div class="cta"><a class="go" href="midad/index.html">الذهاب إلى ستوديو المداد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a><a class="go go2" href="midad/3d/index.html">طريقة العرض 2</a></div>
  </div>
  <img src="assets/marafi-white-full.svg" alt="مرافئ">
 </div></header>
@@ -91,7 +93,7 @@ function card(p){
  '<div class="body"><div class="meta"><span class="status">'+esc(p.status)+'</span><span>'+esc(p.place)+'</span><span>'+esc(p.category)+'</span></div>'+
  '<h2>'+esc(p.name)+'</h2><p>'+esc(p.summary)+'</p>'+
  '<ul>'+(p.facts||[]).map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>'+
- '<a class="open" href="'+esc(p.link)+'">افتح العرض</a></div></article>'
+ '<div class="links">'+(p.views||[{label:'افتح العرض',link:p.link}]).map((v,i)=>'<a class="open'+(i?' alt':'')+'" href="'+esc(v.link)+'">'+esc(v.label)+'</a>').join('')+'</div></div></article>'
 }
 function render(){
  const list=all.filter(p=>(cat==='الكل'||p.category===cat));
