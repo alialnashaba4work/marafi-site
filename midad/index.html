@@ -1,0 +1,68 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ستوديو المداد | جولة ثلاثية الأبعاد</title>
+<meta name="description" content="استكشف ستوديو المداد في الزنج واختر توزيع المقاعد والإضاءة وشاهد شعار ورشتك داخل القاعة.">
+<link rel="icon" href="mark.svg"><link rel="preload" href="assets/arabic-600.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="identity"><img width="36" height="46" src="mark.svg" alt=""><h1>ستوديو المداد</h1><span class="place"><i data-i="pin"></i>الزنج، البحرين</span></div>
+<div class="actions"><button id="reset" title="إعادة الضبط" aria-label="إعادة الضبط"><i data-i="reset"></i><span>إعادة الضبط</span></button><button id="shot"><i data-i="camera"></i><span>حفظ لقطة <bdi>4K</bdi></span></button></div></header>
+<main>
+<section id="viewer" aria-label="جولة داخل ستوديو المداد">
+<canvas id="room" tabindex="0" aria-label="مشهد تفاعلي للقاعة. اسحب لتغيير الاتجاه، وقرّب بإصبعين أو بعجلة الفأرة."></canvas>
+<div id="loading"><img src="mark.svg" width="54" alt=""><div>تجهيز القاعة…</div></div>
+<div class="viewbar">
+<button class="fold" aria-controls="details" aria-expanded="true" id="fold"><i data-i="fold"></i><span>إخفاء التفاصيل</span></button>
+<div class="views" id="views">
+<button data-view="entry" aria-pressed="true"><i data-i="scan"></i>المدخل</button>
+<button data-view="top" aria-pressed="false"><i data-i="cube"></i>من الأعلى</button>
+<button data-view="stage" aria-pressed="false"><i data-i="present"></i>التقديم</button>
+<button data-view="table" aria-pressed="false"><i data-i="paper"></i>الطاولة</button>
+<button data-view="lounge" aria-pressed="false"><i data-i="sofa"></i>الاستراحة</button>
+</div>
+<div class="zooms" dir="ltr"><button id="expand" aria-label="ملء الشاشة" title="ملء الشاشة"><i data-i="expand"></i></button><b></b><button id="minus" aria-label="تصغير" title="تصغير"><i data-i="minus"></i></button><button id="plus" title="تقريب" aria-label="تقريب"><i data-i="plus"></i></button></div>
+</div>
+<div id="hint"><i data-i="drag"></i>اسحب لاستكشاف القاعة</div>
+<div role="status" id="toast"></div>
+</section>
+<div class="below" id="details">
+<section class="controls" aria-label="تخصيص القاعة">
+<div class="setup">
+<h2>تخطيط القاعة</h2>
+<div class="layouts">
+<button data-plan="groups" aria-pressed="true"><i data-i="groups"></i>مجموعات</button>
+<button data-plan="theatre" aria-pressed="false"><i data-i="theatre"></i>مسرح</button>
+<button data-plan="meeting" aria-pressed="false"><i data-i="meeting"></i>اجتماع</button>
+</div>
+</div>
+<div class="scheme">
+<h2>أجواء القاعة</h2>
+<div class="weather">
+<div class="switches">
+<button role="switch" id="lights" aria-checked="true"><i data-i="lamp"></i>الإضاءة<em></em></button>
+<button role="switch" id="blinds" aria-checked="false"><i data-i="curtain"></i>فتح الستائر<em></em></button>
+</div>
+<div class="time">
+<button data-time="day" aria-pressed="true"><i data-i="sun"></i>نهار</button>
+<button data-time="night" aria-pressed="false"><i data-i="moon"></i>ليل</button>
+</div>
+</div>
+</div>
+<div class="branding">
+<div class="brandheading"><h2>هوية الورشة</h2><button role="switch" id="brand" aria-label="إظهار الهوية" title="إظهار الهوية أو إخفاؤها" aria-checked="true"><em></em></button></div>
+<input type="file" id="upload" accept="image/png,image/jpeg,image/svg+xml,image/webp,application/pdf,.pdf" hidden>
+<div class="brandBox" id="brandBox"><div class="activebrand"><img width="50" height="50" alt="" src="assets/marafi-blue-mark.svg" id="logo"><span id="brandname">مرافئ</span><button id="remove" title="الرجوع إلى هوية مرافئ" aria-label="الرجوع إلى هوية مرافئ" hidden><i data-i="x"></i></button></div><button id="brandBtn" title="PNG · JPG · SVG · WebP · PDF"><i data-i="upload"></i>رفع شعار</button></div>
+</div>
+</section>
+<section class="information">
+<div class="caption"><h2>ستوديو المداد</h2><p>متاح للإيجار لإقامة الدورات والورش التدريبية</p></div>
+<ul>
+<li><i data-i="measure"></i>حوالي 60 م²</li>
+<li><i data-i="chair"></i>حتى 25 كرسيًا</li>
+<li><i data-i="desk"></i>6 طاولات</li>
+<li><i data-i="speaker"></i>نظام صوتي</li>
+<li><i data-i="screen"></i>تلفزيون 65 بوصة للعروض</li>
+</ul>
+</section>
+</div>
+</main>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشاريع مرافئ</title>
+<meta name="description" content="معرض مشاريع مركز مرافئ للتدريب والتطوير: جولات تفاعلية وعروض لكل مشروع في مكان واحد.">
+<meta property="og:title" content="مشاريع مرافئ">
+<meta property="og:description" content="معرض مشاريع مركز مرافئ للتدريب والتطوير.">
+<meta property="og:image" content="assets/covers/midad.jpg">
+<link rel="icon" href="assets/marafi-blue-mark.svg">
+<link rel="preload" href="assets/fonts/greta-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Greta;src:url(assets/fonts/greta-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Greta;src:url(assets/fonts/greta-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(assets/fonts/arabic-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(assets/fonts/arabic-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(assets/fonts/arabic-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Plex;src:url(assets/fonts/arabic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;
+ --blue:#1C75BC;--sand:#E3C58F;
+ --bg:light-dark(#ffffff,#0b1a2c);--ink:light-dark(#0E2A47,#eaf1f8);--soft:light-dark(#4a5f75,#a9bccf);
+ --card:light-dark(#ffffff,#10243a);--line:light-dark(#dbe5ef,#22384f);--chip:light-dark(#E8F1FA,#173049)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Plex,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--blue);color:#fff}
+header{position:relative;overflow:hidden}
+header::after{content:"";position:absolute;inset-inline-end:-120px;bottom:-220px;width:520px;height:520px;border-radius:50%;box-shadow:0 0 0 60px #ffffff10,0 0 0 120px #ffffff0a,0 0 0 180px #ffffff07;pointer-events:none}
+header .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding-block:56px 64px}
+header img{height:150px;width:auto}
+h1,h2{font-family:Greta,Plex,system-ui,sans-serif}
+.go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#fff;color:var(--blue);text-decoration:none;font-weight:700;font-size:18px;min-height:54px;padding:0 26px;border-radius:14px;box-shadow:0 6px 20px #0E2A4730}
+.go:hover{background:var(--sand);color:#0E2A47}
+.go svg{width:20px;height:20px}
+.section{font-size:20px;margin:40px 0 4px}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.08;margin:0 0 10px;font-weight:700}
+header p{margin:0;font-size:18px;max-width:56ch;opacity:.92}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding-block:26px 8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.filters button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:24px;padding-block:18px 56px}
+.grid.one{grid-template-columns:minmax(0,1fr)}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.one article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.cover{display:block;aspect-ratio:16/9;background:var(--chip);overflow:hidden}
+.one .cover{aspect-ratio:auto;min-height:320px}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+article:hover .cover img{transform:scale(1.03)}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--soft)}
+.status{background:var(--sand);color:#0E2A47;font-weight:600;padding:2px 12px;border-radius:999px}
+h2{font-size:26px;line-height:1.2;margin:0}
+.body p{margin:0;color:var(--soft)}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+li{background:var(--chip);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:500}
+.open{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;min-height:46px;padding:0 22px;border-radius:12px}
+.open:hover{filter:brightness(1.1)}
+.empty{padding:40px 0;color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}header img{height:90px;order:-1}.one article{grid-template-columns:minmax(0,1fr)}.one .cover{min-height:0;aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){.cover img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div>
+  <h1>مشاريع مرافئ</h1>
+  <p>مشاريع مركز مرافئ للتدريب والتطوير في مكان واحد، مع عرض تفاعلي لكل مشروع.</p>
+  <a class="go" href="midad/">الذهاب إلى ستوديو المداد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+ </div>
+ <img src="assets/marafi-white-full.svg" alt="مرافئ">
+</div></header>
+<main class="wrap">
+ <h2 class="section">المشاريع</h2>
+ <div class="filters" id="filters"></div>
+ <div class="grid" id="grid"><p class="empty">جارٍ تحميل المشاريع…</p></div>
+</main>
+<footer><div class="wrap"><span>مركز مرافئ للتدريب والتطوير</span><span id="updated"></span></div></footer>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const $=id=>document.getElementById(id);
+let all=[],cat='الكل';
+function card(p){
+ return '<article><a class="cover" href="'+esc(p.link)+'" tabindex="-1" aria-hidden="true"><img loading="lazy" src="'+esc(p.cover)+'" alt=""></a>'+
+ '<div class="body"><div class="meta"><span class="status">'+esc(p.status)+'</span><span>'+esc(p.place)+'</span><span>'+esc(p.category)+'</span></div>'+
+ '<h2>'+esc(p.name)+'</h2><p>'+esc(p.summary)+'</p>'+
+ '<ul>'+(p.facts||[]).map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>'+
+ '<a class="open" href="'+esc(p.link)+'">افتح العرض</a></div></article>'
+}
+function render(){
+ const list=all.filter(p=>(cat==='الكل'||p.category===cat));
+ $('grid').className='grid'+(list.length===1?' one':'');
+ $('grid').innerHTML=list.length?list.map(card).join(''):'<p class="empty">لا توجد مشاريع مطابقة.</p>';
+}
+fetch('projects.json').then(r=>r.json()).then(data=>{
+ all=data;
+ const cats=['الكل',...new Set(data.map(p=>p.category))];
+ $('filters').innerHTML=cats.length>2?cats.map(c=>'<button type="button" aria-pressed="'+(c===cat)+'">'+esc(c)+'</button>').join(''):'';
+ $('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;[...$('filters').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+ const last=data.map(p=>p.updated).filter(Boolean).sort().pop();
+ if(last)$('updated').textContent='آخر تحديث: '+last;
+ render();
+}).catch(()=>{$('grid').innerHTML='<p class="empty">تعذّر تحميل قائمة المشاريع.</p>'});
+}
+</script>
+</body>
+</html>
